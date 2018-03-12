@@ -1,4 +1,4 @@
-peopleテーブル people  
+学生テーブル students  
 ID:id int pk/autoIncreament  
 名前：name varchar(255) not null  
 携帯：phone varchar(255) not null  
@@ -13,7 +13,7 @@ ID:id int pk/autoIncreament
 ソフト削除:deleted_at timestamp  
 rememberToken();  
 
-学歴テーブル　study_history  
+学歴テーブル　study_histories  
 ID:id int pk/autoIncreament  
 人物ID:person_id int not null fk(people 'id')  
 開始年月：start_at data not null  
@@ -24,7 +24,7 @@ ID:id int pk/autoIncreament
 ソフト削除:deleted_at timestamp  
 
 
-職歴テーブル　work_history  
+職歴テーブル　work_histories  
 ID:id int pk/autoIncreament  
 人物ID:person_id int not null fk(people 'id')  
 開始年月：start_at data not null  
