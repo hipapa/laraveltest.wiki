@@ -18,7 +18,7 @@ rememberToken();
 
 学歴テーブル　study_history  
 ID:id int pk/autoIncreament  
-人物ID:person_id int not null  
+人物ID:person_id int not null fk(people 'id')  
 開始年月：start_at data not null  
 終了年月：end_at data not null  
 内容：event vachar(255) not null  
@@ -29,7 +29,7 @@ rememberToken();
 
 職歴テーブル　work_history  
 ID:id int pk/autoIncreament  
-人物ID:person_id int not null  
+人物ID:person_id int not null fk(people 'id')  
 開始年月：start_at data not null  
 終了年月：end_at data not null  
 内容：event vachar(255) not null  
@@ -40,7 +40,7 @@ rememberToken();
 
 資格テーブル　qualification  
 ID:id int pk/autoIncreament  
-人物ID:person_id int not null  
+人物ID:person_id int not null fk(people 'id')  
 内容：event vachar(255) not null  
 作成時間:created_at timestamp  
 更新時間:updated_at timestamp  
