@@ -16,8 +16,8 @@ rememberToken();
 学歴テーブル　study_histories  
 ID:id int pk/autoIncreament  
 学生ID:student_id int not null fk(student 'id')  
-開始年月：start_at data  
-終了年月：end_at data  
+開始年月：start_at date  
+終了年月：end_at date  
 内容：event vachar(255) not null  
 作成時間:created_at timestamp  
 更新時間:updated_at timestamp  
@@ -27,8 +27,8 @@ ID:id int pk/autoIncreament
 職歴テーブル　work_histories  
 ID:id int pk/autoIncreament  
 学生ID:student_id int not null fk(student 'id')  
-開始年月：start_at data  
-終了年月：end_at data  
+開始年月：start_at date  
+終了年月：end_at date  
 内容：event vachar(255) not null  
 作成時間:created_at timestamp  
 更新時間:updated_at timestamp  
