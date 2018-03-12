@@ -2,7 +2,7 @@
 ID:id int pk/autoIncreament  
 名前：name varchar(255) not null  
 携帯：phone varchar(255) not null  
-誕生日：birthday data not null  
+誕生日：birthday date not null  
 住所：address varchar（255）not null  
 性別：gender int not null  
 写真：photo vachar(255) not null   
