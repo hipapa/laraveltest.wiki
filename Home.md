@@ -35,10 +35,3 @@ ID:id int pk/autoIncreament
 ソフト削除:deleted_at timestamp  
 
 
-資格テーブル　qualification  
-ID:id int pk/autoIncreament  
-人物ID:person_id int not null fk(people 'id')  
-内容：event vachar(255) not null  
-作成時間:created_at timestamp  
-更新時間:updated_at timestamp  
-ソフト削除:deleted_at timestamp  
